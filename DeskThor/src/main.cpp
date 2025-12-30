@@ -7,8 +7,6 @@ VL53L0X sensor;
 const int PINUP = 1;
 const int PINDWN = 0;
 const int GPIO1 = 3;
-const int SDA = 8;
-const int SCL = 9;
 const int XSHUT = 10;
 
 #define HIGH_ACCURACY
